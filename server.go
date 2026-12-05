@@ -49,7 +49,12 @@ var Handler = http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 
 		title := r.Form.Get("title")
 		author := r.Form.Get("author")
-		notes := r.Form.Get("notes")
+
+		var format string
+		if r.Form.Has("format") {
+			format = "Format: " + r.Form.Get("format") + "\r\n\r\n"
+		}
+		notes := format + r.Form.Get("notes")
 
 		id, err := postPaste(&paste, &title, &author, &notes)
 		if err != nil {
