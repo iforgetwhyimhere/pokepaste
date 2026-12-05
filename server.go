@@ -50,7 +50,7 @@ var Handler = http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		title := r.Form.Get("title")
 		author := r.Form.Get("author")
 
-		var format string
+		format := ""
 		if r.Form.Has("format") {
 			format = "Format: " + r.Form.Get("format") + "\r\n\r\n"
 		}
