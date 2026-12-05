@@ -384,7 +384,7 @@ var pokemonData = map[string]map[string]interface{}{
 	"Meowth-Gmax": {
 		"id":   uint(52),
 		"form": uint(3),
-		"type": "steel",
+		"type": "normal",
 	},
 	"Persian": {
 		"id":   uint(53),
@@ -601,7 +601,7 @@ var pokemonData = map[string]map[string]interface{}{
 		"form": uint(0),
 		"type": "normal",
 	},
-	"Farfetch’d": {
+	"Farfetch\u2019d": {
 		"id":   uint(83),
 		"form": uint(0),
 		"type": "normal",
@@ -616,7 +616,7 @@ var pokemonData = map[string]map[string]interface{}{
 		"form": uint(1),
 		"type": "fighting",
 	},
-	"Farfetch’d-Galar": {
+	"Farfetch\u2019d-Galar": {
 		"id":   uint(83),
 		"form": uint(1),
 		"type": "fighting",
@@ -1034,7 +1034,7 @@ var pokemonData = map[string]map[string]interface{}{
 	"Moltres-Galar": {
 		"id":   uint(146),
 		"form": uint(1),
-		"type": "fire",
+		"type": "dark",
 	},
 	"Dratini": {
 		"id":   uint(147),
@@ -3466,6 +3466,11 @@ var pokemonData = map[string]map[string]interface{}{
 		"form": uint(0),
 		"type": "fire",
 	},
+	"Darumaka-Galar": {
+		"id":   uint(554),
+		"form": uint(1),
+		"type": "ice",
+	},
 	"Darmanitan": {
 		"id":   uint(555),
 		"form": uint(0),
@@ -5041,6 +5046,11 @@ var pokemonData = map[string]map[string]interface{}{
 		"form": uint(8),
 		"type": "rock",
 	},
+	"Minior-Yellow": {
+		"id":   uint(774),
+		"form": uint(9),
+		"type": "rock",
+	},
 	"Minior-Green": {
 		"id":   uint(774),
 		"form": uint(10),
@@ -5257,619 +5267,1734 @@ var pokemonData = map[string]map[string]interface{}{
 		"type": "electric",
 	},
 	"Meltan": {
-		"id": uint(808),
+		"id":   uint(808),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Melmetal": {
-		"id": uint(809),
+		"id":   uint(809),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Melmetal-Gmax": {
-		"id": uint(809),
+		"id":   uint(809),
 		"form": uint(1),
 		"type": "steel",
 	},
 	"Grookey": {
-		"id": uint(810),
+		"id":   uint(810),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Thwackey": {
-		"id": uint(811),
+		"id":   uint(811),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Rillaboom": {
-		"id": uint(812),
+		"id":   uint(812),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Rillaboom-Gmax": {
-		"id": uint(812),
+		"id":   uint(812),
 		"form": uint(1),
 		"type": "grass",
 	},
 	"Scorbunny": {
-		"id": uint(813),
+		"id":   uint(813),
 		"form": uint(0),
 		"type": "fire",
 	},
 	"Raboot": {
-		"id": uint(814),
+		"id":   uint(814),
 		"form": uint(0),
 		"type": "fire",
 	},
 	"Cinderace": {
-		"id": uint(815),
+		"id":   uint(815),
 		"form": uint(0),
 		"type": "fire",
 	},
 	"Cinderace-Gmax": {
-		"id": uint(815),
+		"id":   uint(815),
 		"form": uint(1),
 		"type": "fire",
 	},
 	"Sobble": {
-		"id": uint(816),
+		"id":   uint(816),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Drizzile": {
-		"id": uint(817),
+		"id":   uint(817),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Inteleon": {
-		"id": uint(818),
+		"id":   uint(818),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Inteleon-Gmax": {
-		"id": uint(818),
+		"id":   uint(818),
 		"form": uint(1),
 		"type": "water",
 	},
 	"Skwovet": {
-		"id": uint(819),
+		"id":   uint(819),
 		"form": uint(0),
 		"type": "normal",
 	},
 	"Greedent": {
-		"id": uint(820),
+		"id":   uint(820),
 		"form": uint(0),
 		"type": "normal",
 	},
 	"Rookidee": {
-		"id": uint(821),
+		"id":   uint(821),
 		"form": uint(0),
 		"type": "flying",
 	},
 	"Corvisquire": {
-		"id": uint(822),
+		"id":   uint(822),
 		"form": uint(0),
 		"type": "flying",
 	},
 	"Corviknight": {
-		"id": uint(823),
+		"id":   uint(823),
 		"form": uint(0),
 		"type": "flying",
 	},
 	"Corviknight-Gmax": {
-		"id": uint(823),
+		"id":   uint(823),
 		"form": uint(1),
 		"type": "flying",
 	},
 	"Blipbug": {
-		"id": uint(824),
+		"id":   uint(824),
 		"form": uint(0),
 		"type": "bug",
 	},
 	"Dottler": {
-		"id": uint(825),
+		"id":   uint(825),
 		"form": uint(0),
 		"type": "bug",
 	},
 	"Orbeetle": {
-		"id": uint(826),
+		"id":   uint(826),
 		"form": uint(0),
 		"type": "bug",
 	},
 	"Orbeetle-Gmax": {
-		"id": uint(826),
+		"id":   uint(826),
 		"form": uint(1),
 		"type": "bug",
 	},
 	"Nickit": {
-		"id": uint(827),
+		"id":   uint(827),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Thievul": {
-		"id": uint(828),
+		"id":   uint(828),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Gossifleur": {
-		"id": uint(829),
+		"id":   uint(829),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Eldegoss": {
-		"id": uint(830),
+		"id":   uint(830),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Wooloo": {
-		"id": uint(831),
+		"id":   uint(831),
 		"form": uint(0),
 		"type": "normal",
 	},
 	"Dubwool": {
-		"id": uint(832),
+		"id":   uint(832),
 		"form": uint(0),
 		"type": "normal",
 	},
 	"Chewtle": {
-		"id": uint(833),
+		"id":   uint(833),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Drednaw": {
-		"id": uint(834),
+		"id":   uint(834),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Drednaw-Gmax": {
-		"id": uint(834),
+		"id":   uint(834),
 		"form": uint(1),
 		"type": "water",
 	},
 	"Yamper": {
-		"id": uint(835),
+		"id":   uint(835),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Boltund": {
-		"id": uint(836),
+		"id":   uint(836),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Rolycoly": {
-		"id": uint(837),
+		"id":   uint(837),
 		"form": uint(0),
 		"type": "rock",
 	},
 	"Carkol": {
-		"id": uint(838),
+		"id":   uint(838),
 		"form": uint(0),
 		"type": "rock",
 	},
 	"Coalossal": {
-		"id": uint(839),
+		"id":   uint(839),
 		"form": uint(0),
 		"type": "rock",
 	},
 	"Coalossal-Gmax": {
-		"id": uint(839),
+		"id":   uint(839),
 		"form": uint(1),
 		"type": "rock",
 	},
 	"Applin": {
-		"id": uint(840),
+		"id":   uint(840),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Flapple": {
-		"id": uint(841),
+		"id":   uint(841),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Flapple-Gmax": {
-		"id": uint(841),
+		"id":   uint(841),
 		"form": uint(1),
 		"type": "grass",
 	},
 	"Appletun": {
-		"id": uint(842),
+		"id":   uint(842),
 		"form": uint(0),
 		"type": "grass",
 	},
 	"Appletun-Gmax": {
-		"id": uint(842),
+		"id":   uint(842),
 		"form": uint(1),
 		"type": "grass",
 	},
 	"Silicobra": {
-		"id": uint(843),
+		"id":   uint(843),
 		"form": uint(0),
 		"type": "ground",
 	},
 	"Sandaconda": {
-		"id": uint(844),
+		"id":   uint(844),
 		"form": uint(0),
 		"type": "ground",
 	},
 	"Sandaconda-Gmax": {
-		"id": uint(844),
+		"id":   uint(844),
 		"form": uint(1),
 		"type": "ground",
 	},
 	"Cramorant": {
-		"id": uint(845),
+		"id":   uint(845),
 		"form": uint(0),
 		"type": "flying",
 	},
 	"Cramorant-Gulping": {
-		"id": uint(845),
+		"id":   uint(845),
 		"form": uint(1),
 		"type": "flying",
 	},
 	"Cramorant-Gorging": {
-		"id": uint(845),
+		"id":   uint(845),
 		"form": uint(2),
 		"type": "flying",
 	},
 	"Arrokuda": {
-		"id": uint(846),
+		"id":   uint(846),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Barraskewda": {
-		"id": uint(847),
+		"id":   uint(847),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Toxel": {
-		"id": uint(848),
+		"id":   uint(848),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Toxtricity": {
-		"id": uint(849),
+		"id":   uint(849),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Toxtricity-Low-Key": {
-		"id": uint(849),
+		"id":   uint(849),
 		"form": uint(1),
 		"type": "electric",
 	},
 	"Toxtricity-Gmax": {
-		"id": uint(844),
+		"id":   uint(849),
 		"form": uint(2),
 		"type": "electric",
 	},
 	"Sizzlipede": {
-		"id": uint(850),
+		"id":   uint(850),
 		"form": uint(0),
 		"type": "fire",
 	},
 	"Centiskorch": {
-		"id": uint(851),
+		"id":   uint(851),
 		"form": uint(0),
 		"type": "fire",
 	},
 	"Centiskorch-Gmax": {
-		"id": uint(851),
+		"id":   uint(851),
 		"form": uint(1),
 		"type": "fire",
 	},
 	"Clobbopus": {
-		"id": uint(852),
+		"id":   uint(852),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Grapploct": {
-		"id": uint(853),
+		"id":   uint(853),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Sinistea": {
-		"id": uint(854),
+		"id":   uint(854),
 		"form": uint(0),
 		"type": "ghost",
 	},
 	"Polteageist": {
-		"id": uint(855),
+		"id":   uint(855),
 		"form": uint(0),
 		"type": "ghost",
 	},
 	"Hatenna": {
-		"id": uint(856),
+		"id":   uint(856),
 		"form": uint(0),
 		"type": "psychic",
 	},
 	"Hattrem": {
-		"id": uint(857),
+		"id":   uint(857),
 		"form": uint(0),
 		"type": "psychic",
 	},
 	"Hatterene": {
-		"id": uint(858),
+		"id":   uint(858),
 		"form": uint(0),
 		"type": "psychic",
 	},
 	"Hatterene-Gmax": {
-		"id": uint(858),
+		"id":   uint(858),
 		"form": uint(1),
 		"type": "psychic",
 	},
 	"Impidimp": {
-		"id": uint(859),
+		"id":   uint(859),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Morgrem": {
-		"id": uint(860),
+		"id":   uint(860),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Grimmsnarl": {
-		"id": uint(861),
+		"id":   uint(861),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Grimmsnarl-Gmax": {
-		"id": uint(861),
+		"id":   uint(861),
 		"form": uint(1),
 		"type": "dark",
 	},
 	"Obstagoon": {
-		"id": uint(862),
+		"id":   uint(862),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Perrserker": {
-		"id": uint(863),
+		"id":   uint(863),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Cursola": {
-		"id": uint(864),
+		"id":   uint(864),
 		"form": uint(0),
 		"type": "ghost",
 	},
 	"Sirfetch'd": {
-		"id": uint(865),
+		"id":   uint(865),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Mr. Rime": {
-		"id": uint(866),
+		"id":   uint(866),
 		"form": uint(0),
 		"type": "ice",
 	},
 	"Runerigus": {
-		"id": uint(867),
+		"id":   uint(867),
 		"form": uint(0),
 		"type": "ground",
 	},
 	"Milcery": {
-		"id": uint(868),
+		"id":   uint(868),
 		"form": uint(0),
 		"type": "fairy",
 	},
 	"Alcremie": {
-		"id": uint(869),
+		"id":   uint(869),
 		"form": uint(0),
 		"type": "fairy",
 	},
 	"Alcremie-Gmax": {
-		"id": uint(869),
+		"id":   uint(869),
 		"form": uint(1),
 		"type": "fairy",
 	},
 	"Falinks": {
-		"id": uint(870),
+		"id":   uint(870),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Pincurchin": {
-		"id": uint(871),
+		"id":   uint(871),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Snom": {
-		"id": uint(872),
+		"id":   uint(872),
 		"form": uint(0),
 		"type": "ice",
 	},
 	"Frosmoth": {
-		"id": uint(873),
+		"id":   uint(873),
 		"form": uint(0),
 		"type": "ice",
 	},
 	"Stonjourner": {
-		"id": uint(874),
+		"id":   uint(874),
 		"form": uint(0),
 		"type": "rock",
 	},
 	"Eiscue": {
-		"id": uint(875),
+		"id":   uint(875),
 		"form": uint(0),
 		"type": "ice",
 	},
 	"Eiscue-Noice": {
-		"id": uint(875),
+		"id":   uint(875),
 		"form": uint(1),
 		"type": "ice",
 	},
 	"Indeedee": {
-		"id": uint(876),
+		"id":   uint(876),
 		"form": uint(0),
 		"type": "psychic",
 	},
 	"Indeedee-F": {
-		"id": uint(876),
+		"id":   uint(876),
 		"form": uint(1),
 		"type": "psychic",
 	},
 	"Morpeko": {
-		"id": uint(877),
+		"id":   uint(877),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Morpeko-Hangry": {
-		"id": uint(877),
+		"id":   uint(877),
 		"form": uint(1),
 		"type": "electric",
 	},
 	"Cufant": {
-		"id": uint(878),
+		"id":   uint(878),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Copperajah": {
-		"id": uint(879),
+		"id":   uint(879),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Copperajah-Gmax": {
-		"id": uint(879),
+		"id":   uint(879),
 		"form": uint(1),
 		"type": "steel",
 	},
 	"Dracozolt": {
-		"id": uint(880),
+		"id":   uint(880),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Arctozolt": {
-		"id": uint(881),
+		"id":   uint(881),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Dracovish": {
-		"id": uint(882),
+		"id":   uint(882),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Arctovish": {
-		"id": uint(883),
+		"id":   uint(883),
 		"form": uint(0),
 		"type": "water",
 	},
 	"Duraludon": {
-		"id": uint(884),
+		"id":   uint(884),
 		"form": uint(0),
 		"type": "steel",
 	},
 	"Duraludon-Gmax": {
-		"id": uint(884),
+		"id":   uint(884),
 		"form": uint(1),
 		"type": "steel",
 	},
 	"Dreepy": {
-		"id": uint(885),
+		"id":   uint(885),
 		"form": uint(0),
 		"type": "dragon",
 	},
 	"Drakloak": {
-		"id": uint(886),
+		"id":   uint(886),
 		"form": uint(0),
 		"type": "dragon",
 	},
 	"Dragapult": {
-		"id": uint(887),
+		"id":   uint(887),
 		"form": uint(0),
 		"type": "dragon",
 	},
 	"Zacian": {
-		"id": uint(888),
+		"id":   uint(888),
 		"form": uint(0),
 		"type": "fairy",
 	},
 	"Zacian-Crowned": {
-		"id": uint(888),
+		"id":   uint(888),
 		"form": uint(1),
 		"type": "fairy",
 	},
 	"Zamazenta": {
-		"id": uint(889),
+		"id":   uint(889),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Zamazenta-Crowned": {
-		"id": uint(889),
+		"id":   uint(889),
 		"form": uint(1),
 		"type": "fighting",
 	},
 	"Eternatus": {
-		"id": uint(890),
+		"id":   uint(890),
 		"form": uint(0),
 		"type": "poison",
 	},
 	"Eternatus-Eternamax": {
-		"id": uint(890),
+		"id":   uint(890),
 		"form": uint(1),
 		"type": "poison",
 	},
 	"Kubfu": {
-		"id": uint(891),
+		"id":   uint(891),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Urshifu": {
-		"id": uint(892),
+		"id":   uint(892),
 		"form": uint(0),
 		"type": "fighting",
 	},
 	"Urshifu-Rapid-Strike": {
-		"id": uint(892),
+		"id":   uint(892),
 		"form": uint(1),
 		"type": "fighting",
 	},
 	"Urshifu-Gmax": {
-		"id": uint(892),
+		"id":   uint(892),
 		"form": uint(2),
 		"type": "fighting",
 	},
 	"Urshifu-Rapid-Strike-Gmax": {
-		"id": uint(892),
+		"id":   uint(892),
 		"form": uint(3),
 		"type": "fighting",
 	},
 	"Zarude": {
-		"id": uint(893),
+		"id":   uint(893),
 		"form": uint(0),
 		"type": "dark",
 	},
 	"Regieleki": {
-		"id": uint(894),
+		"id":   uint(894),
 		"form": uint(0),
 		"type": "electric",
 	},
 	"Regidrago": {
-		"id": uint(895),
+		"id":   uint(895),
 		"form": uint(0),
 		"type": "dragon",
 	},
 	"Glastrier": {
-		"id": uint(896),
+		"id":   uint(896),
 		"form": uint(0),
 		"type": "ice",
 	},
 	"Spectrier": {
-		"id": uint(897),
+		"id":   uint(897),
 		"form": uint(0),
 		"type": "ghost",
 	},
 	"Calyrex": {
-		"id": uint(898),
+		"id":   uint(898),
 		"form": uint(0),
 		"type": "psychic",
 	},
 	"Calyrex-Ice": {
-		"id": uint(898),
+		"id":   uint(898),
 		"form": uint(1),
 		"type": "psychic",
 	},
 	"Calyrex-Shadow": {
-		"id": uint(898),
+		"id":   uint(898),
 		"form": uint(2),
 		"type": "psychic",
+	},
+	"Raichu-Mega-X": {
+		"id":   uint(26),
+		"form": uint(2),
+		"type": "electric",
+	},
+	"Raichu-Mega-Y": {
+		"id":   uint(26),
+		"form": uint(3),
+		"type": "electric",
+	},
+	"Clefable-Mega": {
+		"id":   uint(36),
+		"form": uint(1),
+		"type": "fairy",
+	},
+	"Growlithe-Hisui": {
+		"id":   uint(58),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Arcanine-Hisui": {
+		"id":   uint(59),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Victreebel-Mega": {
+		"id":   uint(71),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Voltorb-Hisui": {
+		"id":   uint(100),
+		"form": uint(1),
+		"type": "electric",
+	},
+	"Electrode-Hisui": {
+		"id":   uint(101),
+		"form": uint(1),
+		"type": "electric",
+	},
+	"Starmie-Mega": {
+		"id":   uint(121),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Tauros-Paldea-Combat": {
+		"id":   uint(128),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Tauros-Paldea-Blaze": {
+		"id":   uint(128),
+		"form": uint(2),
+		"type": "fighting",
+	},
+	"Tauros-Paldea-Aqua": {
+		"id":   uint(128),
+		"form": uint(3),
+		"type": "fighting",
+	},
+	"Dragonite-Mega": {
+		"id":   uint(149),
+		"form": uint(1),
+		"type": "dragon",
+	},
+	"Meganium-Mega": {
+		"id":   uint(154),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Typhlosion-Hisui": {
+		"id":   uint(157),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Feraligatr-Mega": {
+		"id":   uint(160),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Wooper-Paldea": {
+		"id":   uint(194),
+		"form": uint(1),
+		"type": "poison",
+	},
+	"Qwilfish-Hisui": {
+		"id":   uint(211),
+		"form": uint(1),
+		"type": "dark",
+	},
+	"Sneasel-Hisui": {
+		"id":   uint(215),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Skarmory-Mega": {
+		"id":   uint(227),
+		"form": uint(1),
+		"type": "steel",
+	},
+	"Chimecho-Mega": {
+		"id":   uint(358),
+		"form": uint(1),
+		"type": "psychic",
+	},
+	"Absol-Mega-Z": {
+		"id":   uint(359),
+		"form": uint(2),
+		"type": "dark",
+	},
+	"Staraptor-Mega": {
+		"id":   uint(398),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Garchomp-Mega-Z": {
+		"id":   uint(445),
+		"form": uint(2),
+		"type": "dragon",
+	},
+	"Lucario-Mega-Z": {
+		"id":   uint(448),
+		"form": uint(2),
+		"type": "fighting",
+	},
+	"Froslass-Mega": {
+		"id":   uint(478),
+		"form": uint(1),
+		"type": "ice",
+	},
+	"Dialga-Origin": {
+		"id":   uint(483),
+		"form": uint(1),
+		"type": "steel",
+	},
+	"Palkia-Origin": {
+		"id":   uint(484),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Heatran-Mega": {
+		"id":   uint(485),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Darkrai-Mega": {
+		"id":   uint(491),
+		"form": uint(1),
+		"type": "dark",
+	},
+	"Emboar-Mega": {
+		"id":   uint(500),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Samurott-Hisui": {
+		"id":   uint(503),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Excadrill-Mega": {
+		"id":   uint(530),
+		"form": uint(1),
+		"type": "ground",
+	},
+	"Scolipede-Mega": {
+		"id":   uint(545),
+		"form": uint(1),
+		"type": "bug",
+	},
+	"Lilligant-Hisui": {
+		"id":   uint(549),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Basculin-White-Striped": {
+		"id":   uint(550),
+		"form": uint(2),
+		"type": "water",
+	},
+	"Scrafty-Mega": {
+		"id":   uint(560),
+		"form": uint(1),
+		"type": "dark",
+	},
+	"Zorua-Hisui": {
+		"id":   uint(570),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Zoroark-Hisui": {
+		"id":   uint(571),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Eelektross-Mega": {
+		"id":   uint(604),
+		"form": uint(1),
+		"type": "electric",
+	},
+	"Chandelure-Mega": {
+		"id":   uint(609),
+		"form": uint(1),
+		"type": "ghost",
+	},
+	"Golurk-Mega": {
+		"id":   uint(623),
+		"form": uint(1),
+		"type": "ground",
+	},
+	"Braviary-Hisui": {
+		"id":   uint(628),
+		"form": uint(1),
+		"type": "psychic",
+	},
+	"Chesnaught-Mega": {
+		"id":   uint(652),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Delphox-Mega": {
+		"id":   uint(655),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Greninja-Mega": {
+		"id":   uint(658),
+		"form": uint(3),
+		"type": "water",
+	},
+	"Pyroar-Mega": {
+		"id":   uint(668),
+		"form": uint(1),
+		"type": "fire",
+	},
+	"Floette-Mega": {
+		"id":   uint(670),
+		"form": uint(6),
+		"type": "fairy",
+	},
+	"Meowstic-Mega": {
+		"id":   uint(678),
+		"form": uint(2),
+		"type": "psychic",
+	},
+	"Meowstic-F-Mega": {
+		"id":   uint(678),
+		"form": uint(3),
+		"type": "psychic",
+	},
+	"Malamar-Mega": {
+		"id":   uint(687),
+		"form": uint(1),
+		"type": "dark",
+	},
+	"Barbaracle-Mega": {
+		"id":   uint(689),
+		"form": uint(1),
+		"type": "rock",
+	},
+	"Dragalge-Mega": {
+		"id":   uint(691),
+		"form": uint(1),
+		"type": "poison",
+	},
+	"Hawlucha-Mega": {
+		"id":   uint(701),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Sliggoo-Hisui": {
+		"id":   uint(705),
+		"form": uint(1),
+		"type": "steel",
+	},
+	"Goodra-Hisui": {
+		"id":   uint(706),
+		"form": uint(1),
+		"type": "steel",
+	},
+	"Avalugg-Hisui": {
+		"id":   uint(713),
+		"form": uint(1),
+		"type": "ice",
+	},
+	"Zygarde-Mega": {
+		"id":   uint(718),
+		"form": uint(5),
+		"type": "dragon",
+	},
+	"Decidueye-Hisui": {
+		"id":   uint(724),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Crabominable-Mega": {
+		"id":   uint(740),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Golisopod-Mega": {
+		"id":   uint(768),
+		"form": uint(1),
+		"type": "bug",
+	},
+	"Drampa-Mega": {
+		"id":   uint(780),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Magearna-Mega": {
+		"id":   uint(801),
+		"form": uint(1),
+		"type": "steel",
+	},
+	"Magearna-Original-Mega": {
+		"id":   uint(801),
+		"form": uint(2),
+		"type": "steel",
+	},
+	"Zeraora-Mega": {
+		"id":   uint(807),
+		"form": uint(1),
+		"type": "electric",
+	},
+	"Falinks-Mega": {
+		"id":   uint(870),
+		"form": uint(1),
+		"type": "fighting",
+	},
+	"Wyrdeer": {
+		"id":   uint(899),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Kleavor": {
+		"id":   uint(900),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Ursaluna": {
+		"id":   uint(901),
+		"form": uint(0),
+		"type": "ground",
+	},
+	"Ursaluna-Bloodmoon": {
+		"id":   uint(901),
+		"form": uint(1),
+		"type": "ground",
+	},
+	"Basculegion": {
+		"id":   uint(902),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Basculegion-F": {
+		"id":   uint(902),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Sneasler": {
+		"id":   uint(903),
+		"form": uint(0),
+		"type": "fighting",
+	},
+	"Overqwil": {
+		"id":   uint(904),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Enamorus": {
+		"id":   uint(905),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Enamorus-Therian": {
+		"id":   uint(905),
+		"form": uint(1),
+		"type": "fairy",
+	},
+	"Sprigatito": {
+		"id":   uint(906),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Floragato": {
+		"id":   uint(907),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Meowscarada": {
+		"id":   uint(908),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Fuecoco": {
+		"id":   uint(909),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Crocalor": {
+		"id":   uint(910),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Skeledirge": {
+		"id":   uint(911),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Quaxly": {
+		"id":   uint(912),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Quaxwell": {
+		"id":   uint(913),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Quaquaval": {
+		"id":   uint(914),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Lechonk": {
+		"id":   uint(915),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Oinkologne": {
+		"id":   uint(916),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Oinkologne-F": {
+		"id":   uint(916),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Tarountula": {
+		"id":   uint(917),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Spidops": {
+		"id":   uint(918),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Nymble": {
+		"id":   uint(919),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Lokix": {
+		"id":   uint(920),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Pawmi": {
+		"id":   uint(921),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Pawmo": {
+		"id":   uint(922),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Pawmot": {
+		"id":   uint(923),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Tandemaus": {
+		"id":   uint(924),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Maushold": {
+		"id":   uint(925),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Maushold-Four": {
+		"id":   uint(925),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Fidough": {
+		"id":   uint(926),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Dachsbun": {
+		"id":   uint(927),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Smoliv": {
+		"id":   uint(928),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Dolliv": {
+		"id":   uint(929),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Arboliva": {
+		"id":   uint(930),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Squawkabilly": {
+		"id":   uint(931),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Squawkabilly-Blue": {
+		"id":   uint(931),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Squawkabilly-Yellow": {
+		"id":   uint(931),
+		"form": uint(2),
+		"type": "normal",
+	},
+	"Squawkabilly-White": {
+		"id":   uint(931),
+		"form": uint(3),
+		"type": "normal",
+	},
+	"Nacli": {
+		"id":   uint(932),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Naclstack": {
+		"id":   uint(933),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Garganacl": {
+		"id":   uint(934),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Charcadet": {
+		"id":   uint(935),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Armarouge": {
+		"id":   uint(936),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Ceruledge": {
+		"id":   uint(937),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Tadbulb": {
+		"id":   uint(938),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Bellibolt": {
+		"id":   uint(939),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Wattrel": {
+		"id":   uint(940),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Kilowattrel": {
+		"id":   uint(941),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Maschiff": {
+		"id":   uint(942),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Mabosstiff": {
+		"id":   uint(943),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Shroodle": {
+		"id":   uint(944),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Grafaiai": {
+		"id":   uint(945),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Bramblin": {
+		"id":   uint(946),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Brambleghast": {
+		"id":   uint(947),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Toedscool": {
+		"id":   uint(948),
+		"form": uint(0),
+		"type": "ground",
+	},
+	"Toedscruel": {
+		"id":   uint(949),
+		"form": uint(0),
+		"type": "ground",
+	},
+	"Klawf": {
+		"id":   uint(950),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Capsakid": {
+		"id":   uint(951),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Scovillain": {
+		"id":   uint(952),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Scovillain-Mega": {
+		"id":   uint(952),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Rellor": {
+		"id":   uint(953),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Rabsca": {
+		"id":   uint(954),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Flittle": {
+		"id":   uint(955),
+		"form": uint(0),
+		"type": "psychic",
+	},
+	"Espathra": {
+		"id":   uint(956),
+		"form": uint(0),
+		"type": "psychic",
+	},
+	"Tinkatink": {
+		"id":   uint(957),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Tinkatuff": {
+		"id":   uint(958),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Tinkaton": {
+		"id":   uint(959),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Wiglett": {
+		"id":   uint(960),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Wugtrio": {
+		"id":   uint(961),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Bombirdier": {
+		"id":   uint(962),
+		"form": uint(0),
+		"type": "flying",
+	},
+	"Finizen": {
+		"id":   uint(963),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Palafin": {
+		"id":   uint(964),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Palafin-Hero": {
+		"id":   uint(964),
+		"form": uint(1),
+		"type": "water",
+	},
+	"Varoom": {
+		"id":   uint(965),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Revavroom": {
+		"id":   uint(966),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Cyclizar": {
+		"id":   uint(967),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Orthworm": {
+		"id":   uint(968),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Glimmet": {
+		"id":   uint(969),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Glimmora": {
+		"id":   uint(970),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Glimmora-Mega": {
+		"id":   uint(970),
+		"form": uint(1),
+		"type": "rock",
+	},
+	"Greavard": {
+		"id":   uint(971),
+		"form": uint(0),
+		"type": "ghost",
+	},
+	"Houndstone": {
+		"id":   uint(972),
+		"form": uint(0),
+		"type": "ghost",
+	},
+	"Flamigo": {
+		"id":   uint(973),
+		"form": uint(0),
+		"type": "flying",
+	},
+	"Cetoddle": {
+		"id":   uint(974),
+		"form": uint(0),
+		"type": "ice",
+	},
+	"Cetitan": {
+		"id":   uint(975),
+		"form": uint(0),
+		"type": "ice",
+	},
+	"Veluza": {
+		"id":   uint(976),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Dondozo": {
+		"id":   uint(977),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Tatsugiri": {
+		"id":   uint(978),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Tatsugiri-Droopy": {
+		"id":   uint(978),
+		"form": uint(1),
+		"type": "dragon",
+	},
+	"Tatsugiri-Stretchy": {
+		"id":   uint(978),
+		"form": uint(2),
+		"type": "dragon",
+	},
+	"Tatsugiri-Curly-Mega": {
+		"id":   uint(978),
+		"form": uint(3),
+		"type": "dragon",
+	},
+	"Tatsugiri-Droopy-Mega": {
+		"id":   uint(978),
+		"form": uint(4),
+		"type": "dragon",
+	},
+	"Tatsugiri-Stretchy-Mega": {
+		"id":   uint(978),
+		"form": uint(5),
+		"type": "dragon",
+	},
+	"Annihilape": {
+		"id":   uint(979),
+		"form": uint(0),
+		"type": "fighting",
+	},
+	"Clodsire": {
+		"id":   uint(980),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Farigiraf": {
+		"id":   uint(981),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Dudunsparce": {
+		"id":   uint(982),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Dudunsparce-Three-Segment": {
+		"id":   uint(982),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Kingambit": {
+		"id":   uint(983),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Great Tusk": {
+		"id":   uint(984),
+		"form": uint(0),
+		"type": "ground",
+	},
+	"Scream Tail": {
+		"id":   uint(985),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Brute Bonnet": {
+		"id":   uint(986),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Flutter Mane": {
+		"id":   uint(987),
+		"form": uint(0),
+		"type": "ghost",
+	},
+	"Slither Wing": {
+		"id":   uint(988),
+		"form": uint(0),
+		"type": "bug",
+	},
+	"Sandy Shocks": {
+		"id":   uint(989),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Iron Treads": {
+		"id":   uint(990),
+		"form": uint(0),
+		"type": "ground",
+	},
+	"Iron Bundle": {
+		"id":   uint(991),
+		"form": uint(0),
+		"type": "ice",
+	},
+	"Iron Hands": {
+		"id":   uint(992),
+		"form": uint(0),
+		"type": "fighting",
+	},
+	"Iron Jugulis": {
+		"id":   uint(993),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Iron Moth": {
+		"id":   uint(994),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Iron Thorns": {
+		"id":   uint(995),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Frigibax": {
+		"id":   uint(996),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Arctibax": {
+		"id":   uint(997),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Baxcalibur": {
+		"id":   uint(998),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Baxcalibur-Mega": {
+		"id":   uint(998),
+		"form": uint(1),
+		"type": "dragon",
+	},
+	"Gimmighoul": {
+		"id":   uint(999),
+		"form": uint(0),
+		"type": "ghost",
+	},
+	"Gimmighoul-Roaming": {
+		"id":   uint(999),
+		"form": uint(1),
+		"type": "ghost",
+	},
+	"Gholdengo": {
+		"id":   uint(1000),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Wo-Chien": {
+		"id":   uint(1001),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Chien-Pao": {
+		"id":   uint(1002),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Ting-Lu": {
+		"id":   uint(1003),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Chi-Yu": {
+		"id":   uint(1004),
+		"form": uint(0),
+		"type": "dark",
+	},
+	"Roaring Moon": {
+		"id":   uint(1005),
+		"form": uint(0),
+		"type": "dragon",
+	},
+	"Iron Valiant": {
+		"id":   uint(1006),
+		"form": uint(0),
+		"type": "fairy",
+	},
+	"Koraidon": {
+		"id":   uint(1007),
+		"form": uint(0),
+		"type": "fighting",
+	},
+	"Miraidon": {
+		"id":   uint(1008),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Walking Wake": {
+		"id":   uint(1009),
+		"form": uint(0),
+		"type": "water",
+	},
+	"Iron Leaves": {
+		"id":   uint(1010),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Dipplin": {
+		"id":   uint(1011),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Poltchageist": {
+		"id":   uint(1012),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Poltchageist-Artisan": {
+		"id":   uint(1012),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Sinistcha": {
+		"id":   uint(1013),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Sinistcha-Masterpiece": {
+		"id":   uint(1013),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Okidogi": {
+		"id":   uint(1014),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Munkidori": {
+		"id":   uint(1015),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Fezandipiti": {
+		"id":   uint(1016),
+		"form": uint(0),
+		"type": "poison",
+	},
+	"Ogerpon": {
+		"id":   uint(1017),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Ogerpon-Wellspring": {
+		"id":   uint(1017),
+		"form": uint(1),
+		"type": "grass",
+	},
+	"Ogerpon-Hearthflame": {
+		"id":   uint(1017),
+		"form": uint(2),
+		"type": "grass",
+	},
+	"Ogerpon-Cornerstone": {
+		"id":   uint(1017),
+		"form": uint(3),
+		"type": "grass",
+	},
+	"Ogerpon-Teal-Tera": {
+		"id":   uint(1017),
+		"form": uint(4),
+		"type": "grass",
+	},
+	"Ogerpon-Wellspring-Tera": {
+		"id":   uint(1017),
+		"form": uint(5),
+		"type": "grass",
+	},
+	"Ogerpon-Hearthflame-Tera": {
+		"id":   uint(1017),
+		"form": uint(6),
+		"type": "grass",
+	},
+	"Ogerpon-Cornerstone-Tera": {
+		"id":   uint(1017),
+		"form": uint(7),
+		"type": "grass",
+	},
+	"Archaludon": {
+		"id":   uint(1018),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Hydrapple": {
+		"id":   uint(1019),
+		"form": uint(0),
+		"type": "grass",
+	},
+	"Gouging Fire": {
+		"id":   uint(1020),
+		"form": uint(0),
+		"type": "fire",
+	},
+	"Raging Bolt": {
+		"id":   uint(1021),
+		"form": uint(0),
+		"type": "electric",
+	},
+	"Iron Boulder": {
+		"id":   uint(1022),
+		"form": uint(0),
+		"type": "rock",
+	},
+	"Iron Crown": {
+		"id":   uint(1023),
+		"form": uint(0),
+		"type": "steel",
+	},
+	"Terapagos": {
+		"id":   uint(1024),
+		"form": uint(0),
+		"type": "normal",
+	},
+	"Terapagos-Terastal": {
+		"id":   uint(1024),
+		"form": uint(1),
+		"type": "normal",
+	},
+	"Terapagos-Stellar": {
+		"id":   uint(1024),
+		"form": uint(2),
+		"type": "normal",
+	},
+	"Pecharunt": {
+		"id":   uint(1025),
+		"form": uint(0),
+		"type": "poison",
 	},
 	"Syclant": {
 		"id":   uint(10001),
@@ -6134,7 +7259,7 @@ var moveData = map[string]map[string]interface{}{
 		"type":           "normal",
 		"classification": uint(0),
 	},
-	"Conversion uint(2": {
+	"Conversion 2": {
 		"id":             uint(176),
 		"type":           "normal",
 		"classification": uint(0),
@@ -7692,7 +8817,7 @@ var moveData = map[string]map[string]interface{}{
 	"Defog": {
 		"id":             uint(432),
 		"type":           "flying",
-		"classification": uint(3),
+		"classification": uint(0),
 	},
 	"Dragon Ascent": {
 		"id":             uint(620),
@@ -8522,7 +9647,7 @@ var moveData = map[string]map[string]interface{}{
 	"Switcheroo": {
 		"id":             uint(415),
 		"type":           "dark",
-		"classification": uint(3),
+		"classification": uint(0),
 	},
 	"Taunt": {
 		"id":             uint(269),
@@ -9480,178 +10605,798 @@ var moveData = map[string]map[string]interface{}{
 		"classification": uint(0),
 	},
 	"Dynamax Cannon": {
-		"id": 0,
-		"type": "dragon",
+		"id":             uint(744),
+		"type":           "dragon",
 		"classification": uint(2),
 	},
 	"Snipe Shot": {
-		"id": 0,
-		"type": "water",
+		"id":             uint(745),
+		"type":           "water",
 		"classification": uint(2),
 	},
 	"Jaw Lock": {
-		"id": 0,
-		"type": "dark",
+		"id":             uint(746),
+		"type":           "dark",
 		"classification": uint(1),
 	},
 	"Stuff Cheeks": {
-		"id": 0,
-		"type": "normal",
+		"id":             uint(747),
+		"type":           "normal",
 		"classification": uint(0),
 	},
 	"No Retreat": {
-		"id": 0,
-		"type": "fighting",
+		"id":             uint(748),
+		"type":           "fighting",
 		"classification": uint(0),
 	},
 	"Tar Shot": {
-		"id": 0,
-		"type": "rock",
+		"id":             uint(749),
+		"type":           "rock",
 		"classification": uint(0),
 	},
 	"Magic Powder": {
-		"id": 0,
-		"type": "psychic",
+		"id":             uint(750),
+		"type":           "psychic",
 		"classification": uint(0),
 	},
 	"Dragon Darts": {
-		"id": 0,
-		"type": "dragon",
+		"id":             uint(751),
+		"type":           "dragon",
 		"classification": uint(1),
 	},
 	"Teatime": {
-		"id": 0,
-		"type": "normal",
+		"id":             uint(752),
+		"type":           "normal",
 		"classification": uint(0),
 	},
 	"Octolock": {
-		"id": 0,
-		"type": "fighting",
+		"id":             uint(753),
+		"type":           "fighting",
 		"classification": uint(0),
 	},
 	"Bolt Beak": {
-		"id": 0,
-		"type": "electric",
+		"id":             uint(754),
+		"type":           "electric",
 		"classification": uint(1),
 	},
 	"Fishious Rend": {
-		"id": 0,
-		"type": "water",
+		"id":             uint(755),
+		"type":           "water",
 		"classification": uint(1),
 	},
 	"Court Change": {
-		"id": 0,
-		"type": "normal",
+		"id":             uint(756),
+		"type":           "normal",
 		"classification": uint(0),
 	},
 	"Clangorous Soul": {
-		"id": 0,
-		"type": "dragon",
+		"id":             uint(775),
+		"type":           "dragon",
 		"classification": uint(0),
 	},
 	"Body Press": {
-		"id": 0,
-		"type": "fighting",
+		"id":             uint(776),
+		"type":           "fighting",
 		"classification": uint(1),
 	},
 	"Decorate": {
-		"id": 0,
-		"type": "fairy",
+		"id":             uint(777),
+		"type":           "fairy",
 		"classification": uint(0),
 	},
 	"Drum Beating": {
-		"id": 0,
-		"type": "grass",
+		"id":             uint(778),
+		"type":           "grass",
 		"classification": uint(1),
 	},
 	"Snap Trap": {
-		"id": 0,
-		"type": "grass",
+		"id":             uint(779),
+		"type":           "grass",
 		"classification": uint(1),
 	},
 	"Pyro Ball": {
-		"id": 0,
-		"type": "fire",
+		"id":             uint(780),
+		"type":           "fire",
 		"classification": uint(1),
 	},
 	"Behemoth Blade": {
-		"id": 0,
-		"type": "steel",
+		"id":             uint(781),
+		"type":           "steel",
 		"classification": uint(1),
 	},
 	"Behemoth Bash": {
-		"id": 0,
-		"type": "steel",
+		"id":             uint(782),
+		"type":           "steel",
 		"classification": uint(1),
 	},
 	"Aura Wheel": {
-		"id": 0,
-		"type": "electric",
+		"id":             uint(783),
+		"type":           "electric",
 		"classification": uint(1),
 	},
 	"Breaking Swipe": {
-		"id": 0,
-		"type": "dragon",
+		"id":             uint(784),
+		"type":           "dragon",
 		"classification": uint(1),
 	},
 	"Branch Poke": {
-		"id": 0,
-		"type": "grass",
+		"id":             uint(785),
+		"type":           "grass",
 		"classification": uint(1),
 	},
 	"Overdrive": {
-		"id": 0,
-		"type": "electric",
+		"id":             uint(786),
+		"type":           "electric",
 		"classification": uint(2),
 	},
 	"Apple Acid": {
-		"id": 0,
-		"type": "grass",
+		"id":             uint(787),
+		"type":           "grass",
 		"classification": uint(2),
 	},
 	"Grav Apple": {
-		"id": 0,
-		"type": "grass",
+		"id":             uint(788),
+		"type":           "grass",
 		"classification": uint(1),
 	},
 	"Spirit Break": {
-		"id": 0,
-		"type": "fairy",
+		"id":             uint(789),
+		"type":           "fairy",
 		"classification": uint(1),
 	},
 	"Strange Steam": {
-		"id": 0,
-		"type": "fairy",
+		"id":             uint(790),
+		"type":           "fairy",
 		"classification": uint(2),
 	},
 	"Life Dew": {
-		"id": 0,
-		"type": "water",
+		"id":             uint(791),
+		"type":           "water",
 		"classification": uint(0),
 	},
 	"Obstruct": {
-		"id": 0,
-		"type": "dark",
+		"id":             uint(792),
+		"type":           "dark",
 		"classification": uint(0),
 	},
 	"False Surrender": {
-		"id": 0,
-		"type": "dark",
+		"id":             uint(793),
+		"type":           "dark",
 		"classification": uint(1),
 	},
 	"Meteor Assault": {
-		"id": 0,
-		"type": "fighting",
+		"id":             uint(794),
+		"type":           "fighting",
 		"classification": uint(1),
 	},
 	"Eternabeam": {
-		"id": 0,
-		"type": "dragon",
+		"id":             uint(795),
+		"type":           "dragon",
 		"classification": uint(2),
 	},
 	"Steel Beam": {
-		"id": 0,
-		"type": "steel",
+		"id":             uint(796),
+		"type":           "steel",
+		"classification": uint(2),
+	},
+	"Expanding Force": {
+		"id":             uint(797),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Steel Roller": {
+		"id":             uint(798),
+		"type":           "steel",
+		"classification": uint(1),
+	},
+	"Scale Shot": {
+		"id":             uint(799),
+		"type":           "dragon",
+		"classification": uint(1),
+	},
+	"Meteor Beam": {
+		"id":             uint(800),
+		"type":           "rock",
+		"classification": uint(2),
+	},
+	"Shell Side Arm": {
+		"id":             uint(801),
+		"type":           "poison",
+		"classification": uint(2),
+	},
+	"Misty Explosion": {
+		"id":             uint(802),
+		"type":           "fairy",
+		"classification": uint(2),
+	},
+	"Grassy Glide": {
+		"id":             uint(803),
+		"type":           "grass",
+		"classification": uint(1),
+	},
+	"Rising Voltage": {
+		"id":             uint(804),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Terrain Pulse": {
+		"id":             uint(805),
+		"type":           "normal",
+		"classification": uint(2),
+	},
+	"Skitter Smack": {
+		"id":             uint(806),
+		"type":           "bug",
+		"classification": uint(1),
+	},
+	"Burning Jealousy": {
+		"id":             uint(807),
+		"type":           "fire",
+		"classification": uint(2),
+	},
+	"Lash Out": {
+		"id":             uint(808),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Poltergeist": {
+		"id":             uint(809),
+		"type":           "ghost",
+		"classification": uint(1),
+	},
+	"Corrosive Gas": {
+		"id":             uint(810),
+		"type":           "poison",
+		"classification": uint(0),
+	},
+	"Coaching": {
+		"id":             uint(811),
+		"type":           "fighting",
+		"classification": uint(0),
+	},
+	"Flip Turn": {
+		"id":             uint(812),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Triple Axel": {
+		"id":             uint(813),
+		"type":           "ice",
+		"classification": uint(1),
+	},
+	"Dual Wingbeat": {
+		"id":             uint(814),
+		"type":           "flying",
+		"classification": uint(1),
+	},
+	"Scorching Sands": {
+		"id":             uint(815),
+		"type":           "ground",
+		"classification": uint(2),
+	},
+	"Jungle Healing": {
+		"id":             uint(816),
+		"type":           "grass",
+		"classification": uint(0),
+	},
+	"Wicked Blow": {
+		"id":             uint(817),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Surging Strikes": {
+		"id":             uint(818),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Thunder Cage": {
+		"id":             uint(819),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Dragon Energy": {
+		"id":             uint(820),
+		"type":           "dragon",
+		"classification": uint(2),
+	},
+	"Freezing Glare": {
+		"id":             uint(821),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Fiery Wrath": {
+		"id":             uint(822),
+		"type":           "dark",
+		"classification": uint(2),
+	},
+	"Thunderous Kick": {
+		"id":             uint(823),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Glacial Lance": {
+		"id":             uint(824),
+		"type":           "ice",
+		"classification": uint(1),
+	},
+	"Astral Barrage": {
+		"id":             uint(825),
+		"type":           "ghost",
+		"classification": uint(2),
+	},
+	"Eerie Spell": {
+		"id":             uint(826),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Dire Claw": {
+		"id":             uint(827),
+		"type":           "poison",
+		"classification": uint(1),
+	},
+	"Psyshield Bash": {
+		"id":             uint(828),
+		"type":           "psychic",
+		"classification": uint(1),
+	},
+	"Power Shift": {
+		"id":             uint(829),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Stone Axe": {
+		"id":             uint(830),
+		"type":           "rock",
+		"classification": uint(1),
+	},
+	"Springtide Storm": {
+		"id":             uint(831),
+		"type":           "fairy",
+		"classification": uint(2),
+	},
+	"Mystical Power": {
+		"id":             uint(832),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Raging Fury": {
+		"id":             uint(833),
+		"type":           "fire",
+		"classification": uint(1),
+	},
+	"Wave Crash": {
+		"id":             uint(834),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Chloroblast": {
+		"id":             uint(835),
+		"type":           "grass",
+		"classification": uint(2),
+	},
+	"Mountain Gale": {
+		"id":             uint(836),
+		"type":           "ice",
+		"classification": uint(1),
+	},
+	"Victory Dance": {
+		"id":             uint(837),
+		"type":           "fighting",
+		"classification": uint(0),
+	},
+	"Headlong Rush": {
+		"id":             uint(838),
+		"type":           "ground",
+		"classification": uint(1),
+	},
+	"Barb Barrage": {
+		"id":             uint(839),
+		"type":           "poison",
+		"classification": uint(1),
+	},
+	"Esper Wing": {
+		"id":             uint(840),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Bitter Malice": {
+		"id":             uint(841),
+		"type":           "ghost",
+		"classification": uint(2),
+	},
+	"Shelter": {
+		"id":             uint(842),
+		"type":           "steel",
+		"classification": uint(0),
+	},
+	"Triple Arrows": {
+		"id":             uint(843),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Infernal Parade": {
+		"id":             uint(844),
+		"type":           "ghost",
+		"classification": uint(2),
+	},
+	"Ceaseless Edge": {
+		"id":             uint(845),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Bleakwind Storm": {
+		"id":             uint(846),
+		"type":           "flying",
+		"classification": uint(2),
+	},
+	"Wildbolt Storm": {
+		"id":             uint(847),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Sandsear Storm": {
+		"id":             uint(848),
+		"type":           "ground",
+		"classification": uint(2),
+	},
+	"Lunar Blessing": {
+		"id":             uint(849),
+		"type":           "psychic",
+		"classification": uint(0),
+	},
+	"Take Heart": {
+		"id":             uint(850),
+		"type":           "psychic",
+		"classification": uint(0),
+	},
+	"Tera Blast": {
+		"id":             uint(851),
+		"type":           "normal",
+		"classification": uint(2),
+	},
+	"Silk Trap": {
+		"id":             uint(852),
+		"type":           "bug",
+		"classification": uint(0),
+	},
+	"Axe Kick": {
+		"id":             uint(853),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Last Respects": {
+		"id":             uint(854),
+		"type":           "ghost",
+		"classification": uint(1),
+	},
+	"Lumina Crash": {
+		"id":             uint(855),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Order Up": {
+		"id":             uint(856),
+		"type":           "dragon",
+		"classification": uint(1),
+	},
+	"Jet Punch": {
+		"id":             uint(857),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Spicy Extract": {
+		"id":             uint(858),
+		"type":           "grass",
+		"classification": uint(0),
+	},
+	"Spin Out": {
+		"id":             uint(859),
+		"type":           "steel",
+		"classification": uint(1),
+	},
+	"Population Bomb": {
+		"id":             uint(860),
+		"type":           "normal",
+		"classification": uint(1),
+	},
+	"Ice Spinner": {
+		"id":             uint(861),
+		"type":           "ice",
+		"classification": uint(1),
+	},
+	"Glaive Rush": {
+		"id":             uint(862),
+		"type":           "dragon",
+		"classification": uint(1),
+	},
+	"Revival Blessing": {
+		"id":             uint(863),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Salt Cure": {
+		"id":             uint(864),
+		"type":           "rock",
+		"classification": uint(1),
+	},
+	"Triple Dive": {
+		"id":             uint(865),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Mortal Spin": {
+		"id":             uint(866),
+		"type":           "poison",
+		"classification": uint(1),
+	},
+	"Doodle": {
+		"id":             uint(867),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Fillet Away": {
+		"id":             uint(868),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Kowtow Cleave": {
+		"id":             uint(869),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Flower Trick": {
+		"id":             uint(870),
+		"type":           "grass",
+		"classification": uint(1),
+	},
+	"Torch Song": {
+		"id":             uint(871),
+		"type":           "fire",
+		"classification": uint(2),
+	},
+	"Aqua Step": {
+		"id":             uint(872),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Raging Bull": {
+		"id":             uint(873),
+		"type":           "normal",
+		"classification": uint(1),
+	},
+	"Make It Rain": {
+		"id":             uint(874),
+		"type":           "steel",
+		"classification": uint(2),
+	},
+	"Psyblade": {
+		"id":             uint(875),
+		"type":           "psychic",
+		"classification": uint(1),
+	},
+	"Hydro Steam": {
+		"id":             uint(876),
+		"type":           "water",
+		"classification": uint(2),
+	},
+	"Ruination": {
+		"id":             uint(877),
+		"type":           "dark",
+		"classification": uint(2),
+	},
+	"Collision Course": {
+		"id":             uint(878),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Electro Drift": {
+		"id":             uint(879),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Shed Tail": {
+		"id":             uint(880),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Chilly Reception": {
+		"id":             uint(881),
+		"type":           "ice",
+		"classification": uint(0),
+	},
+	"Tidy Up": {
+		"id":             uint(882),
+		"type":           "normal",
+		"classification": uint(0),
+	},
+	"Snowscape": {
+		"id":             uint(883),
+		"type":           "ice",
+		"classification": uint(0),
+	},
+	"Pounce": {
+		"id":             uint(884),
+		"type":           "bug",
+		"classification": uint(1),
+	},
+	"Trailblaze": {
+		"id":             uint(885),
+		"type":           "grass",
+		"classification": uint(1),
+	},
+	"Chilling Water": {
+		"id":             uint(886),
+		"type":           "water",
+		"classification": uint(2),
+	},
+	"Hyper Drill": {
+		"id":             uint(887),
+		"type":           "normal",
+		"classification": uint(1),
+	},
+	"Twin Beam": {
+		"id":             uint(888),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Rage Fist": {
+		"id":             uint(889),
+		"type":           "ghost",
+		"classification": uint(1),
+	},
+	"Armor Cannon": {
+		"id":             uint(890),
+		"type":           "fire",
+		"classification": uint(2),
+	},
+	"Bitter Blade": {
+		"id":             uint(891),
+		"type":           "fire",
+		"classification": uint(1),
+	},
+	"Double Shock": {
+		"id":             uint(892),
+		"type":           "electric",
+		"classification": uint(1),
+	},
+	"Gigaton Hammer": {
+		"id":             uint(893),
+		"type":           "steel",
+		"classification": uint(1),
+	},
+	"Comeuppance": {
+		"id":             uint(894),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Aqua Cutter": {
+		"id":             uint(895),
+		"type":           "water",
+		"classification": uint(1),
+	},
+	"Blazing Torque": {
+		"id":             uint(896),
+		"type":           "fire",
+		"classification": uint(1),
+	},
+	"Wicked Torque": {
+		"id":             uint(897),
+		"type":           "dark",
+		"classification": uint(1),
+	},
+	"Noxious Torque": {
+		"id":             uint(898),
+		"type":           "poison",
+		"classification": uint(1),
+	},
+	"Combat Torque": {
+		"id":             uint(899),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Magical Torque": {
+		"id":             uint(900),
+		"type":           "fairy",
+		"classification": uint(1),
+	},
+	"Blood Moon": {
+		"id":             uint(901),
+		"type":           "normal",
+		"classification": uint(2),
+	},
+	"Matcha Gotcha": {
+		"id":             uint(902),
+		"type":           "grass",
+		"classification": uint(2),
+	},
+	"Syrup Bomb": {
+		"id":             uint(903),
+		"type":           "grass",
+		"classification": uint(2),
+	},
+	"Ivy Cudgel": {
+		"id":             uint(904),
+		"type":           "grass",
+		"classification": uint(1),
+	},
+	"Electro Shot": {
+		"id":             uint(905),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Tera Starstorm": {
+		"id":             uint(906),
+		"type":           "normal",
+		"classification": uint(2),
+	},
+	"Fickle Beam": {
+		"id":             uint(907),
+		"type":           "dragon",
+		"classification": uint(2),
+	},
+	"Burning Bulwark": {
+		"id":             uint(908),
+		"type":           "fire",
+		"classification": uint(0),
+	},
+	"Thunderclap": {
+		"id":             uint(909),
+		"type":           "electric",
+		"classification": uint(2),
+	},
+	"Mighty Cleave": {
+		"id":             uint(910),
+		"type":           "rock",
+		"classification": uint(1),
+	},
+	"Tachyon Cutter": {
+		"id":             uint(911),
+		"type":           "steel",
+		"classification": uint(2),
+	},
+	"Hard Press": {
+		"id":             uint(912),
+		"type":           "steel",
+		"classification": uint(1),
+	},
+	"Dragon Cheer": {
+		"id":             uint(913),
+		"type":           "dragon",
+		"classification": uint(0),
+	},
+	"Alluring Voice": {
+		"id":             uint(914),
+		"type":           "fairy",
+		"classification": uint(2),
+	},
+	"Temper Flare": {
+		"id":             uint(915),
+		"type":           "fire",
+		"classification": uint(1),
+	},
+	"Supercell Slam": {
+		"id":             uint(916),
+		"type":           "electric",
+		"classification": uint(1),
+	},
+	"Psychic Noise": {
+		"id":             uint(917),
+		"type":           "psychic",
+		"classification": uint(2),
+	},
+	"Upper Hand": {
+		"id":             uint(918),
+		"type":           "fighting",
+		"classification": uint(1),
+	},
+	"Malignant Chain": {
+		"id":             uint(919),
+		"type":           "poison",
+		"classification": uint(2),
+	},
+	"Nihil Light": {
+		"id":             uint(920),
+		"type":           "dragon",
 		"classification": uint(2),
 	},
 }
@@ -10045,7 +11790,8 @@ var itemData = map[string]map[string]interface{}{
 		"type": "fighting",
 	},
 	"Fighting Memory": {
-		"id": uint(904),
+		"id":   uint(904),
+		"type": "fighting",
 	},
 	"Fightinium Z": {
 		"id":   uint(782),
@@ -10591,7 +12337,7 @@ var itemData = map[string]map[string]interface{}{
 		"type": "electric",
 	},
 	"Pikashunium Z": {
-		"id":   uint(835),
+		"id":   uint(836),
 		"type": "electric",
 	},
 	"Pinap Berry": {
@@ -11123,5 +12869,306 @@ var itemData = map[string]map[string]interface{}{
 	},
 	"C Tier": {
 		"id": uint(4),
+	},
+	"Safari Ball": {
+		"id": uint(5),
+	},
+	"Enigma Berry": {
+		"id": uint(208),
+	},
+	"Micle Berry": {
+		"id": uint(209),
+	},
+	"Custap Berry": {
+		"id": uint(210),
+	},
+	"Jaboca Berry": {
+		"id": uint(211),
+	},
+	"Rowap Berry": {
+		"id": uint(212),
+	},
+	"Sport Ball": {
+		"id": uint(499),
+	},
+	"Pretty Feather": {
+		"id": uint(571),
+	},
+	"Dream Ball": {
+		"id": uint(576),
+	},
+	"Rusted Sword": {
+		"id": uint(1103),
+	},
+	"Rusted Shield": {
+		"id": uint(1104),
+	},
+	"Strawberry Sweet": {
+		"id": uint(1109),
+	},
+	"Love Sweet": {
+		"id": uint(1110),
+	},
+	"Berry Sweet": {
+		"id": uint(1111),
+	},
+	"Clover Sweet": {
+		"id": uint(1112),
+	},
+	"Flower Sweet": {
+		"id": uint(1113),
+	},
+	"Star Sweet": {
+		"id": uint(1114),
+	},
+	"Ribbon Sweet": {
+		"id": uint(1115),
+	},
+	"Sweet Apple": {
+		"id": uint(1116),
+	},
+	"Tart Apple": {
+		"id": uint(1117),
+	},
+	"Throat Spray": {
+		"id": uint(1118),
+	},
+	"Eject Pack": {
+		"id": uint(1119),
+	},
+	"Heavy-Duty Boots": {
+		"id": uint(1120),
+	},
+	"Blunder Policy": {
+		"id": uint(1121),
+	},
+	"Room Service": {
+		"id": uint(1122),
+	},
+	"Utility Umbrella": {
+		"id": uint(1123),
+	},
+	"Cracked Pot": {
+		"id": uint(1253),
+	},
+	"Chipped Pot": {
+		"id": uint(1254),
+	},
+	"Galarica Cuff": {
+		"id": uint(1582),
+	},
+	"Galarica Wreath": {
+		"id": uint(1592),
+	},
+	"Black Augurite": {
+		"id": uint(1691),
+	},
+	"Peat Block": {
+		"id": uint(1692),
+	},
+	"Adamant Crystal": {
+		"id": uint(1777),
+	},
+	"Lustrous Globe": {
+		"id": uint(1778),
+	},
+	"Griseous Core": {
+		"id": uint(1779),
+	},
+	"Blank Plate": {
+		"id": uint(1780),
+	},
+	"Legend Plate": {
+		"id": uint(1828),
+	},
+	"Malicious Armor": {
+		"id": uint(1861),
+	},
+	"Booster Energy": {
+		"id": uint(1880),
+	},
+	"Ability Shield": {
+		"id": uint(1881),
+	},
+	"Clear Amulet": {
+		"id": uint(1882),
+	},
+	"Mirror Herb": {
+		"id": uint(1883),
+	},
+	"Punching Glove": {
+		"id": uint(1884),
+	},
+	"Covert Cloak": {
+		"id": uint(1885),
+	},
+	"Loaded Dice": {
+		"id": uint(1886),
+	},
+	"Auspicious Armor": {
+		"id": uint(2344),
+	},
+	"Fairy Feather": {
+		"id":   uint(2401),
+		"type": "fairy",
+	},
+	"Syrupy Apple": {
+		"id": uint(2402),
+	},
+	"Unremarkable Teacup": {
+		"id": uint(2403),
+	},
+	"Masterpiece Teacup": {
+		"id": uint(2404),
+	},
+	"Cornerstone Mask": {
+		"id":   uint(2406),
+		"type": "rock",
+	},
+	"Wellspring Mask": {
+		"id":   uint(2407),
+		"type": "water",
+	},
+	"Hearthflame Mask": {
+		"id":   uint(2408),
+		"type": "fire",
+	},
+	"Metal Alloy": {
+		"id": uint(2482),
+	},
+	"Clefablite": {
+		"id": uint(2559),
+	},
+	"Victreebelite": {
+		"id": uint(2560),
+	},
+	"Starminite": {
+		"id": uint(2561),
+	},
+	"Dragoninite": {
+		"id": uint(2562),
+	},
+	"Meganiumite": {
+		"id": uint(2563),
+	},
+	"Feraligite": {
+		"id": uint(2564),
+	},
+	"Skarmorite": {
+		"id": uint(2565),
+	},
+	"Froslassite": {
+		"id": uint(2566),
+	},
+	"Heatranite": {
+		"id": uint(2567),
+	},
+	"Darkranite": {
+		"id": uint(2568),
+	},
+	"Emboarite": {
+		"id": uint(2569),
+	},
+	"Excadrite": {
+		"id": uint(2570),
+	},
+	"Scolipite": {
+		"id": uint(2571),
+	},
+	"Scraftinite": {
+		"id": uint(2572),
+	},
+	"Eelektrossite": {
+		"id": uint(2573),
+	},
+	"Chandelurite": {
+		"id": uint(2574),
+	},
+	"Chesnaughtite": {
+		"id": uint(2575),
+	},
+	"Delphoxite": {
+		"id": uint(2576),
+	},
+	"Greninjite": {
+		"id": uint(2577),
+	},
+	"Pyroarite": {
+		"id": uint(2578),
+	},
+	"Floettite": {
+		"id": uint(2579),
+	},
+	"Malamarite": {
+		"id": uint(2580),
+	},
+	"Barbaracite": {
+		"id": uint(2581),
+	},
+	"Dragalgite": {
+		"id": uint(2582),
+	},
+	"Hawluchanite": {
+		"id": uint(2583),
+	},
+	"Zygardite": {
+		"id": uint(2584),
+	},
+	"Drampanite": {
+		"id": uint(2585),
+	},
+	"Zeraorite": {
+		"id": uint(2586),
+	},
+	"Falinksite": {
+		"id": uint(2587),
+	},
+	"Raichunite X": {
+		"id": uint(2635),
+	},
+	"Raichunite Y": {
+		"id": uint(2636),
+	},
+	"Chimechite": {
+		"id": uint(2637),
+	},
+	"Absolite Z": {
+		"id": uint(2638),
+	},
+	"Staraptite": {
+		"id": uint(2639),
+	},
+	"Garchompite Z": {
+		"id": uint(2640),
+	},
+	"Lucarionite Z": {
+		"id": uint(2641),
+	},
+	"Golurkite": {
+		"id": uint(2642),
+	},
+	"Meowsticite": {
+		"id": uint(2643),
+	},
+	"Crabominite": {
+		"id": uint(2644),
+	},
+	"Golisopite": {
+		"id": uint(2645),
+	},
+	"Magearnite": {
+		"id": uint(2646),
+	},
+	"Scovillainite": {
+		"id": uint(2647),
+	},
+	"Baxcalibrite": {
+		"id": uint(2648),
+	},
+	"Tatsugirinite": {
+		"id": uint(2649),
+	},
+	"Glimmoranite": {
+		"id": uint(2650),
 	},
 }
