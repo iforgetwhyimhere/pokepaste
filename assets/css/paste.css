@@ -54,6 +54,10 @@ aside {
 	-ms-user-select: none;
 }
 
+aside p {
+	white-space: pre-wrap;
+}
+
 @media (max-width: 750px) {
 	aside {
 		display: none;
